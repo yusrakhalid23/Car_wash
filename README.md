@@ -29,6 +29,3 @@ It replaces manual processes with automated booking, record-keeping, and reporti
 - **Backend:** PHP  
 - **Database:** MySQL  
 - **Tools:** XAMPP / WAMP, GitHub  
-
-   git clone https://github.com/your-username/car-wash-management-system.git
-   cd car-wash-management-system
